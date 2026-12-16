@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:plotguard_test;MODE=MySQL;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+app:
+  portal-url: http://localhost:5173
+  jwt:
+    secret: test-secret-key-for-junit-runs-32-bytes-minimum
+    expiration-ms: 86400000
+  razorpay:
+    key-id: ""
+    key-secret: ""
+    webhook-secret: ""
+

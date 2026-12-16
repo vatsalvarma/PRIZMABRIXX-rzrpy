@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #f5f6fa;
+    color: #14132a;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+@keyframes auroraDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(24px, -16px, 0) scale(1.06);
+  }
+}
+
+@keyframes auroraDriftReverse {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-22px, 16px, 0) scale(1.07);
+  }
+}
+
+@keyframes sheenSweep {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-20deg);
+  }
+}
+
+.aurora-orb-1 {
+  animation: auroraDrift 15s ease-in-out infinite;
+}
+
+.aurora-orb-2 {
+  animation: auroraDriftReverse 19s ease-in-out infinite;
+}
+
+.finnova-card {
+  background: #ffffff;
+  border: 1px solid #ebedf5;
+  box-shadow:
+    0 1px 2px rgba(20, 19, 42, 0.03),
+    0 12px 32px -16px rgba(91, 77, 247, 0.12);
+}
+
+.finnova-dark-shell {
+  background: linear-gradient(180deg, #161530 0%, #111026 100%);
+  box-shadow: 0 24px 55px -20px rgba(17, 16, 38, 0.45);
+}
+
+.finnova-violet-panel {
+  background: linear-gradient(135deg, #6457fa 0%, #5246e8 55%, #7367ff 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.24),
+    0 16px 38px -12px rgba(82, 70, 232, 0.5);
+}
+
+.finnova-subglass {
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+}
+
+.btn-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-sheen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transform: translateX(-140%) skewX(-20deg);
+}
+
+.btn-sheen:hover::after {
+  animation: sheenSweep 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Sleek ultra-thin black scrollbar for dark obsidian panels */
+.dark-slim-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.dark-slim-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.dark-slim-scroll::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.dark-slim-scroll::-webkit-scrollbar-thumb {
+  background: rgba(5, 5, 14, 0.72);
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: background 0.2s ease;
+}
+
+.dark-slim-scroll:hover::-webkit-scrollbar-thumb {
+  background: rgba(5, 5, 14, 0.92);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+@supports (-moz-appearance: none) {
+  .dark-slim-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(5, 5, 14, 0.8) transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora-orb-1,
+  .aurora-orb-2,
+  .btn-sheen:hover::after {
+    animation: none !important;
+  }
+}
