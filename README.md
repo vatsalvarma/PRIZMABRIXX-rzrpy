@@ -1,6 +1,16 @@
 # PlotGuard — Real Estate SaaS Billing, License & Lead Capture Platform
+---
+<img width="1891" height="863" alt="image" src="https://github.com/user-attachments/assets/d4475a14-e8f1-4f5c-bdf2-93b1047bf471" />
+---
+<img width="1897" height="866" alt="image" src="https://github.com/user-attachments/assets/5a4859ef-c402-4f1c-a7d9-7323d29da24a" />
 
 Full-stack platform built with **React + TypeScript + Tailwind CSS**, **Java 17 + Spring Boot 3.3**, and **MySQL 8.0**.
+---
+<img width="1917" height="862" alt="image" src="https://github.com/user-attachments/assets/b9e91367-a07c-4df4-94c8-d488bdece457" />
+---
+<img width="1892" height="865" alt="image" src="https://github.com/user-attachments/assets/bfeb37de-88da-4bfc-ba75-9fcf31a0af21" />
+---
+<img width="1917" height="863" alt="image" src="https://github.com/user-attachments/assets/bba3ef1d-be2a-4bec-97c3-b962d0b9cd36" />
 
 ## Folder Structure
 - `database/schema.sql` — MySQL 8.0 database schema (`users`, `projects`, `subscriptions`, `payments`, `ad_campaigns`, `leads`, `reminder_logs`)
